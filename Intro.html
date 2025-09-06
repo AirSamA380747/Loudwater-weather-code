@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Fixed Size Card with Title</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    :root {
+      --card-width: 550px;   /* 👈 fixed width */
+      --card-height: 600px;  /* 👈 fixed height */
+      --card-bg: #1b2333;
+      --text: #e5e7eb;
+      --border: rgba(255,255,255,0.08);
+      --radius: 1rem;
+    }
+
+    body {
+      margin: 0;
+      background: transparent;
+      font-family: system-ui, sans-serif;
+      color: var(--text);
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      padding: 1rem;
+    }
+
+    .container {
+      width: var(--card-width);
+      height: var(--card-height);
+      display: flex;
+      flex-direction: column;
+      box-sizing: border-box;
+      gap: 0.75rem;
+    }
+
+    .title-box {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-align: center;
+      flex-shrink: 0; /* stays fixed height */
+    }
+
+    .card {
+      flex: 1;
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem;
+      font-size: 1rem;
+      overflow-y: auto; /* 👈 scroll inside if text too long */
+      box-sizing: border-box;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="title-box">
+      Loudwater Weather
+    </div>
+    <div class="card">
+      Welcome to Loudwater Weather, the local weather station for Loudwater. This website is optimised for portrait like phones. At the moment, this website is still in production and you could see a few changes every now and then. I am currently using an Arduino Uno R4 WiFi and a TMP36 sensor so it only shows temp in degrees Celsius and degrees Fahrenheit. In the future I plan to use a Raspberry Pi Pico 2 WH with an AM2320 sensor so it can show temperature and humidity. I will be making a small complete weather station to make this predict weather for the next few hours or a day or two. Also when navigating the website you need to use the lighter blue colour as that is solid and won't move when you scroll.
+    </div>
+  </div>
+</body>
+</html>

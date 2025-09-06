@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Map with Text Box (Vertical)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      margin: 0;
+      background: transparent;
+      font-family: system-ui, sans-serif;
+      color: #e5e7eb;
+      display: flex;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .container {
+      width: 100%;
+      max-width: 600px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .title-box {
+      background: #1b2333;
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(6px);
+      border-radius: 1rem;
+      padding: 1rem;
+      box-shadow: none;
+      font-size: 1.25rem;
+      font-weight: bold;
+      text-align: center;
+    }
+    .map {
+      width: 100%;
+      aspect-ratio: 1 / 1; /* square map */
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+    }
+    .map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .card {
+      background: #1b2333;
+      border: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(6px);
+      border-radius: 1rem;
+      padding: 1rem;
+      box-shadow: none;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="title-box">
+      Where is Loudwater?
+    </div>
+    <div class="map">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d9911.042172303598!2d-0.694453!3d51.609276!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNTHCsDM2JzI4LjEiTiAwwrA0MSczOS4wIlc!5e0!3m2!1sen!2suk!4v1755671930777!5m2!1sen!2suk">
+      </iframe>
+    </div>
+    <div class="card">
+      Now, for those of you who are local, you'll already know where Loudwater is but for those of you who aren't, here's where. Loudwater is a small town just outside High Wycombe in Buckinghamshire, England. I've also added a map so that you can get a visual understanding of where it is. I put the pin on the local Premier Inn which is in Loudwater.
+    </div>
+  </div>
+</body>
+</html>
